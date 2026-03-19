@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+
+html, body {
+  height: 100%;;
+  width: 100%;
+  background-color: rgb(98, 111, 122);
+}
+
+form {
+  padding: 35px;
+}
+
+#notes {
+  padding: 30px;
+}
+
+#list {
+  padding: 20px;
+}
